@@ -1,0 +1,18 @@
+# Backups
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Agent scripts (internal tools, not part of the website)
+.agent/
+
+# Python cache
+__pycache__/
+*.pyc
